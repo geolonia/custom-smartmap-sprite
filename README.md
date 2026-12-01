@@ -28,3 +28,8 @@
 
 ### プレビューの確認
 https://geolonia.github.io/custom-smartmap-sprite/
+
+### ビルド
+
+`npm run build` で `icons/` の SVG からスプライトシートを `_site/` に作ります。
+作った PNG は `scripts/optimize-sprite.js` で 256 色のパレット PNG に変換して軽くしています（塗りつぶしパターンの色を優先して残します）。
